@@ -1,0 +1,104 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(225, 75, 75);
+}
+
+.container{
+    display: flex;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    border: 4px solid black;
+
+}
+@media (orientation: portrait){
+    body {
+        background-color: rgb(60, 204, 223); }
+}
+
+.container{
+    justify-content: space-around;
+}
+
+@media (orientation: landscape){
+    body{ 
+        background-color: aquamarine;
+    }
+}
+
+.container{
+    justify-content: space-around;
+}
+
+@media (width<=400px) {
+  body {
+    background-color: rgb(248, 252, 8);
+  }
+
+  .container {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 576px) {
+    body{
+        background-color: blanchedalmond;
+    }
+}
+
+.box {
+    border: 3px solid black;
+}
+
+.container{
+    justify-content: space-evenly;
+}
+
+@media(max-width:768px){
+    body{
+        background-color: cornflowerblue;
+    }
+}
+
+.box{
+    border: 3px solid black;
+}
+
+.container{
+    justify-content: space-evenly;
+}
+
+@media(min-width:768px)and(max-width:990px){
+    body{
+        background-color: crimson   ;
+    }
+}
+
+.box{
+    border: 3px solid black;
+}
+
+.container {
+    justify-content: space-between;
+}
+
+@media print and (max-width: 768px) {
+  body {
+    background-color: rgb(171, 81, 81);
+  }
+
+  .box {
+    border: 3px solid black;
+  }
+
+  .container {
+    justify-content: space-around;
+  }
+}
